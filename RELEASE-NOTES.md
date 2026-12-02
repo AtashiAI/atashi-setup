@@ -2,6 +2,16 @@
 
 These notes are written in plain words for people who use Atashi, not for developers. They cover what you will notice.
 
+## 1.0.53
+
+- **Your agents run as your own Claude Code or Codex.** They use your own sign in and your own settings for those tools, in the folder you choose. Atashi no longer keeps a private copy of those tools' folders for them.
+- **Talk and Work share one running assistant** for each agent, where the assistant allows it, so moving between them keeps it open. This now includes Codex on Windows.
+- **Folder names with brackets or stars** now work as work folders.
+- **Windows:** an assistant installed with npm now starts, and Windows sign in folders, system folders and other people's folders are closed to Work.
+- **Codex plugins** you tick for an agent work again.
+
+The Mac app is for Macs with an Apple chip. On Windows, get Atashi from the Microsoft Store; it shows 1.0.53 once Microsoft has approved it.
+
 ## 1.0.33
 
 - **A Mac app**, for Macs with an Apple chip (M1 or later).
