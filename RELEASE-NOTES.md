@@ -5,8 +5,8 @@ These notes are written in plain words for people who use Atashi, not for develo
 ## 1.0.53
 
 - **Your agents run as your own Claude Code or Codex.** They use your own sign in and your own settings for those tools, in the folder you choose. Atashi no longer keeps a private copy of those tools' folders for them.
-- **Talk and Work share one running assistant** for each agent, where the assistant allows it, so moving between them keeps it open. This now includes Codex on Windows.
-- **Folder names with brackets or stars** now work as work folders.
+- **Talk and Work share one running assistant** for each agent, where the assistant allows it, so moving between them keeps it open.
+- **Windows folder names with brackets** now work.
 - **Windows:** an assistant installed with npm now starts, and Windows sign in folders, system folders and other people's folders are closed to Work.
 - **Codex plugins** you tick for an agent work again.
 
