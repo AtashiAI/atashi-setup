@@ -73,7 +73,7 @@ The Robotics team, which flies a simulated drone and works with robot software, 
 
 - **Get it from the right place.** The download page is always the source of truth for the current version and its checksum. This page never repeats a checksum, so nothing you read here can go out of date.
 - **Windows will show a warning.** The Windows build is not code signed yet. Only carry on if the file came from the download page or this repository's Releases, and its checksum matches.
-- **So will a Mac.** The Mac app is not notarised by Apple yet. The first time you open it, go to System Settings, then Privacy and Security, and choose Open Anyway, but only if the file came from one of those two places and its checksum matches.
+- **A Mac may ask once.** The Mac app is signed and notarised by Apple, so it opens like any other Mac app. The first time you open it, your Mac may ask you to confirm once, because it came from the internet. Only carry on if the file came from the download page or this repository's Releases.
 - **Updates are your call.** Atashi never installs an update by itself. The app tells you when a new version is out, and you come back to the download page.
 - **Work happens on your terms.** It runs only with your consent, in the folder you choose, on the engine you choose. Atashi Desktop blocks its agents from your assistant's own sign in and key files in the usual ways. Read each plan before you press Approve.
 - **No source code here.** This repository holds the setup instructions and the release files.
