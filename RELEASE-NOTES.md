@@ -2,6 +2,28 @@
 
 These notes are written in plain words for people who use Atashi, not for developers. They cover what you will notice.
 
+## 1.0.77
+
+- **Set up Work with one press.** Atashi can install Claude Code or Codex for you from their makers, and then opens their own sign in.
+- **Your own setup comes with you.** Connectors, skills and settings you already have in Claude Code or Codex work in Atashi too.
+- **Manual asks you, Auto uses your assistant's own checks.** On Manual you get a card before an agent acts. Some cards offer Allow always.
+- **Agents can ask to open apps and files.** Codex can also ask to control the computer, and Claude Code to use your Chrome. Each has its own switch in Settings, off until you turn it on. Claude in Chrome needs its browser extension and a Claude plan.
+- **Send a message in a room while a Claude Code agent is working.** It reads it at its next step. Other agents read it on their next turn.
+- **Pictures you attach** now reach the agent as pictures in Work.
+- **Closing the window keeps Atashi running** where your computer shows it in the tray.
+- **Updates:** the Mac and Linux apps now install new versions themselves. On Windows the Microsoft Store does it.
+- **Windows:** Codex starts properly, and agents can read project files again.
+
+If you have 1.0.55 or older on a Mac or Linux, download this version from atashi.com.au. Later versions then install themselves.
+
+The Mac app is for Macs with an Apple chip. On Windows, get Atashi from the Microsoft Store.
+
+If you downloaded the Mac app on 30 December 2026 before 9:23 pm (Sydney time), please download it once more.
+
+## 1.0.55
+
+- **Mac:** the window now takes its size from your screen, has a smallest size, and remembers where you left it.
+
 ## 1.0.53
 
 - **Your agents run as your own Claude Code or Codex.** They use your own sign in and your own settings for those tools, in the folder you choose. Atashi no longer keeps a private copy of those tools' folders for them.
